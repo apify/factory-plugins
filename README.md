@@ -1,6 +1,6 @@
 # Factory Plugins Marketplace
 
-Official Factory plugins marketplace containing curated skills, droids, and tools.
+Factory's official plugin marketplace. Factory builds and maintains every plugin listed here.
 
 ## Installation
 
@@ -26,11 +26,7 @@ Or browse available plugins via the UI:
 
 ### core
 
-Core skills for essential functionalities and integrations. Pre-installed by the Droid CLI.
-
-**Skills:**
-
-- `simplify` - Parallel code review across reuse, quality, and efficiency axes
+Default plugin, pre-installed by the Droid CLI.
 
 **Output styles:**
 
@@ -90,7 +86,6 @@ Skills for continuous learning and improvement.
 
 **Skills:**
 
-- `session-navigation` - Search and navigate past Droid sessions
 - `human-writing` - Remove AI writing patterns, make text sound human
 - `skill-creation` - Create and improve Droid skills
 - `visual-design` - Image generation (nanobanana CLI) and presentations (Slidev)
@@ -140,7 +135,14 @@ plugin-name/
 
 ## Contributing
 
-1. Fork this repository
-2. Add your plugin under `plugins/`
-3. Update the marketplace.json
-4. Submit a pull request
+We don't accept pull requests or plugin submissions from outside Factory.
+
+To share your own plugins, publish your own marketplace. Any Git repository with a `.factory-plugin/marketplace.json` works, and users add it the same way they add this one:
+
+```bash
+droid plugin marketplace add your-org/your-plugins
+```
+
+The Factory docs cover the [plugin format](https://docs.factory.com/harness/plugins#build-a-plugin) and the [marketplace catalog](https://docs.factory.com/harness/plugins#marketplaces).
+
+To report a bug in one of these plugins, [open an issue](https://github.com/Factory-AI/factory-plugins/issues).
